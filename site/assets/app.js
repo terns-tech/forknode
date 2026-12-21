@@ -11,7 +11,7 @@
     if (v) { el.textContent = v; } else if (el.getAttribute("data-site") !== "company") { el.textContent = ""; }
   });
   if (S.company) {
-    document.title = S.company + " - India-built enclosures, brackets and harnesses for European robotics teams";
+    document.title = S.company + " - Assembled and tested hardware, built in India";
   }
 
   // ---- contact rows ------------------------------------------------------------
@@ -49,6 +49,12 @@
     $$("a", nav).forEach(function (a) { a.addEventListener("click", function () { nav.classList.remove("open"); toggle.setAttribute("aria-expanded", "false"); }); });
   }
 
+  // ---- optional images: drop any that have not been added yet ------------------
+  $$("img[data-optional]").forEach(function (img) {
+    var hide = function () { img.style.display = "none"; };
+    if (img.complete && !img.naturalWidth) { hide(); } else { img.addEventListener("error", hide); }
+  });
+
   // ---- footer year -------------------------------------------------------------
   var y = $("#year"); if (y) y.textContent = new Date().getFullYear();
 
@@ -77,7 +83,7 @@
 
       var data = {
         name: f.name.value.trim(), company: f.company.value.trim(), email: f.email.value.trim(),
-        need: f.need.value, qty: f.qty.value, message: f.message.value.trim()
+        need: f.need.value, qty: f.qty.value, country: f.country.value.trim(), message: f.message.value.trim()
       };
 
       if (S.formEndpoint) {
@@ -93,6 +99,7 @@
         "Hello" + (S.company ? " " + S.company : "") + ",", "",
         "I would like a quote for: " + data.need,
         "Quantity: " + data.qty,
+        data.country ? "Ship to: " + data.country : "",
         "",
         data.message || "(details to follow)",
         "",

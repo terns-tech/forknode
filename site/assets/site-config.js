@@ -8,7 +8,7 @@
 window.SITE = {
   company: "terns.tech",
   legalName: "",                       // e.g. "Terns Technologies Pvt Ltd" (shown in footer + privacy page if set)
-  tagline: "Enclosures, brackets and harnesses - designed for you, built in India.",
+  tagline: "Assembled and tested hardware, built in India.",
 
   email: "omkar@terns.tech",
   phone: "",                           // e.g. "+91 00000 00000"
@@ -17,7 +17,7 @@ window.SITE = {
 
   city: "Pune, Maharashtra, India",
   address: "",                         // optional full postal address (recommended for B2B trust)
-  hours: "Mon-Fri, 09:00-18:00 IST (04:30-13:30 CET)",
+  hours: "Mon-Fri, 09:00-18:00 IST (UTC+5:30). Calls at other times by appointment.",
   replyTime: "within 2 working days",
 
   // Optional form endpoint (e.g. Formspree). Empty = the form opens the visitor's email app.
