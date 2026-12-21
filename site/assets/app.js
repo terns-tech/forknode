@@ -11,7 +11,7 @@
     if (v) { el.textContent = v; } else if (el.getAttribute("data-site") !== "company") { el.textContent = ""; }
   });
   if (S.company) {
-    document.title = S.company + " - Assembled and tested hardware, built in India";
+    document.title = S.company + " - Robot enclosure and wire harness assembly in India";
   }
 
   // ---- contact rows ------------------------------------------------------------
