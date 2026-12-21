@@ -7,8 +7,8 @@
   --line-d:rgba(241,240,235,.16); --line-l:rgba(23,27,25,.14);
   --max:1180px;
   --sans: ui-sans-serif,-apple-system,BlinkMacSystemFont,"Helvetica Neue","Segoe UI",Arial,sans-serif;
-  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
-  --mono: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --serif:var(--sans);
+  --mono:var(--sans);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -259,3 +259,5 @@ h1 .soft{display:block;color:var(--muted-l)}
   .foot-cols{gap:32px}
   .form{padding:22px}
 }
+
+.robot .tag{font-weight:400;font-size:.95rem;letter-spacing:0;text-transform:none}
