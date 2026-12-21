@@ -7,8 +7,8 @@
   --line-d:rgba(241,240,235,.16); --line-l:rgba(23,27,25,.14);
   --max:1180px;
   --sans: ui-sans-serif,-apple-system,BlinkMacSystemFont,"Helvetica Neue","Segoe UI",Arial,sans-serif;
-  --serif:var(--sans);
-  --mono:var(--sans);
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --mono: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -260,4 +260,7 @@ h1 .soft{display:block;color:var(--muted-l)}
   .form{padding:22px}
 }
 
-.robot .tag{font-weight:400;font-size:.95rem;letter-spacing:0;text-transform:none}
+/* draw the plus as two bars so it sits exactly in the middle */
+.plus{font-size:0;background:linear-gradient(var(--ink),var(--ink)) center/20px 3px no-repeat,linear-gradient(var(--ink),var(--ink)) center/3px 20px no-repeat,var(--green)}
+
+.robot .tag{font-family:var(--sans);font-weight:600;font-size:.95rem;letter-spacing:-.01em;text-transform:none;color:var(--muted-l)}
