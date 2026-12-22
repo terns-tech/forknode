@@ -10,7 +10,7 @@ window.SITE = {
   legalName: "",                       // e.g. "Terns Technologies Pvt Ltd" (shown in footer + privacy page if set)
   tagline: "Assembled and tested hardware, built in India.",
 
-  email: "omkar@terns.tech",
+  email: "hello@terns.tech",
   phone: "",                           // e.g. "+91 00000 00000"
   whatsapp: "",                        // digits only with country code, e.g. "910000000000"
   linkedin: "",                        // full URL of your company page
