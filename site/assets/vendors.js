@@ -42,6 +42,7 @@
     else where.appendChild(el("em", "", "(city unconfirmed)"));
     a.appendChild(where);
     a.appendChild(claims("Processes mentioned:", v.processes));
+    a.appendChild(claims("Materials mentioned:", v.materials));
     a.appendChild(claims("Certificates mentioned:", v.certificates));
     a.appendChild(claims("Minimum order:", v.moq ? [{ name: v.moq.text, source: v.moq.source }] : []));
     var foot = el("p", "vm-links");
@@ -98,6 +99,30 @@
   }
   function names(list) { return list.map(function (x) { return x.name; }); }
 
+  $("filters").addEventListener("submit", function (e) { e.preventDefault(); });
+
+  // CAD check: the file goes to a worker in this browser and nowhere else.
+  var cadWorker = null;
+  $("cad").addEventListener("change", function () {
+    var file = this.files[0], out = $("cad-out");
+    if (cadWorker) cadWorker.terminate();
+    if (!file) { out.textContent = ""; return; }
+    if (!/\.(step|stp)$/i.test(file.name) || file.size > 50 * 1024 * 1024) {
+      out.textContent = "Please choose a .step or .stp file up to 50 MB.";
+      return;
+    }
+    out.textContent = "Reading in your browser. The first time can take a moment.";
+    var fail = function () { out.textContent = "This file could not be read. Try exporting it again as STEP AP214."; };
+    cadWorker = new Worker("assets/cad-worker.js");
+    cadWorker.onerror = fail;
+    cadWorker.onmessage = function (e) {
+      if (e.data.error) return fail();
+      var size = e.data.size.map(function (v) { return v.toFixed(1); }).join(" x ");
+      out.textContent = "Overall size " + size + " mm. " + e.data.bodies + (e.data.bodies === 1 ? " body." : " bodies.");
+    };
+    file.arrayBuffer().then(function (buffer) { cadWorker.postMessage(buffer, [buffer]); }, fail);
+  });
+
   fetch("assets/vendors.json").then(function (r) {
     if (!r.ok) throw new Error(r.status);
     return r.json();
@@ -105,16 +130,18 @@
     all.sort(function (a, b) { return a.name.localeCompare(b.name); });
     options($("process"), [].concat.apply([], all.map(function (v) { return names(v.processes); })));
     options($("cert"), [].concat.apply([], all.map(function (v) { return names(v.certificates); })));
+    options($("material"), [].concat.apply([], all.map(function (v) { return names(v.materials); })));
     options($("country"), all.map(function (v) { return v.country; }));
     map = startMap();
 
     function apply() {
       var q = $("q").value.trim().toLowerCase(), p = $("process").value, c = $("country").value,
-        cert = $("cert").value, nomoq = $("nomoq").checked;
+        cert = $("cert").value, mat = $("material").value, nomoq = $("nomoq").checked;
       var list = all.filter(function (v) {
         return (!q || (v.name + " " + v.city + " " + v.country).toLowerCase().indexOf(q) > -1) &&
           (!p || names(v.processes).indexOf(p) > -1) &&
           (!c || v.country === c) &&
+          (!mat || names(v.materials).indexOf(mat) > -1) &&
           (!cert || names(v.certificates).indexOf(cert) > -1) &&
           (!nomoq || (v.moq && /^no /i.test(v.moq.text)));
       });

@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; worker-src 'self' blob:; connect-src 'self' https://tiles.openfreemap.org; img-src 'self' data: blob: https://tiles.openfreemap.org; style-src 'self' 'unsafe-inline'; form-action 'none'">
   <title>Vendor map - terns.tech</title>
   <meta name="description" content="An open map of hardware manufacturing vendors. Every process, certificate and minimum order claim links to its source.">
   <meta name="theme-color" content="#171b19">
@@ -22,9 +23,6 @@
     </div>
   </header>
   <nav id="nav" class="nav" aria-label="Main">
-    <a href="index.html#build">What we build</a>
-    <a href="index.html#assembly">Assembly</a>
-    <a href="index.html#testing">Testing</a>
     <a href="vendors.html">Vendor map</a>
     <a href="index.html#contact">Contact</a>
   </nav>
@@ -35,9 +33,17 @@
         <p class="kicker">Open vendor map</p>
         <h2>Who makes what, and where the claim comes from.</h2>
         <p class="small">Hardware manufacturers around the world. Entries are collected automatically from each company's own website by matching keywords, and are <strong>not verified by us</strong>. A mention does not prove the company has that process or certificate. It is not a recommendation.</p>
-        <form class="vm-filters" id="filters" onsubmit="return false">
+        <div class="vm-cad">
+          <h3>Have a design? Check it here</h3>
+          <p><strong>Your file never leaves your computer.</strong> It is read inside your browser. We do not upload, store or see it.</p>
+          <label>STEP file (.step or .stp, up to 50 MB)<input type="file" id="cad" accept=".step,.stp"></label>
+          <p id="cad-out" role="status" aria-live="polite"></p>
+          <p class="fine">The check reads overall size and number of bodies. It cannot tell the process or material, or judge whether a part can be made. Choose those below to narrow the list, then ask the vendor about size limits.</p>
+        </div>
+        <form class="vm-filters" id="filters">
           <label>Search<input type="search" id="q" placeholder="Name, city or country"></label>
           <label>Process<select id="process"><option value="">All processes</option></select></label>
+          <label>Material mentioned<select id="material"><option value="">Any</option></select></label>
           <label>Country<select id="country"><option value="">All countries</option></select></label>
           <label>Certificate mentioned<select id="cert"><option value="">Any</option></select></label>
           <label class="vm-check"><input type="checkbox" id="nomoq"> Says no minimum order</label>

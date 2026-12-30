@@ -270,7 +270,7 @@ h1 .soft{display:block;color:var(--muted-l)}
 .bar-link{font:600 .85rem var(--sans);text-decoration:none}
 .bar-link:hover,.bar-link[aria-current="page"]{text-decoration:underline;text-underline-offset:5px}
 .vm-head{padding:110px 0 30px}
-.vm-filters{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.vm-filters{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
 .vm-filters label{margin:0}
 .vm-filters input,.vm-filters select{margin-top:6px}
 .vm-filters .vm-check{display:flex;align-items:center;gap:8px}
@@ -289,3 +289,8 @@ h1 .soft{display:block;color:var(--muted-l)}
 .note p{margin:0 0 10px}
 @media (max-width:900px){.vm-filters{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.vm-filters{grid-template-columns:1fr}}
+.vm-cad{border:1px solid var(--line-d);border-radius:6px;padding:20px 22px;margin:0 0 22px;max-width:760px}
+.vm-cad p{margin:0 0 10px;font-size:.93rem}
+.vm-cad strong{color:var(--green)}
+.vm-cad input{background:var(--paper);margin-top:6px}
+.vm-cad #cad-out{margin:8px 0 0;min-height:1.2em;font-weight:600}
