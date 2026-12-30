@@ -3129,6 +3129,47 @@
   "checked": "2026-12-30"
  },
  {
+  "name": "Elin Electronics",
+  "website": "https://www.elinindia.com",
+  "city": "Ghaziabad",
+  "country": "India",
+  "lat": 28.67,
+  "lng": 77.45,
+  "citySource": "https://www.elinindia.com",
+  "processes": [
+   {
+    "name": "CNC machining",
+    "source": "https://www.elinindia.com"
+   },
+   {
+    "name": "PCB assembly",
+    "source": "https://www.elinindia.com/electronics-manufacturing-services/"
+   },
+   {
+    "name": "Injection moulding",
+    "source": "https://www.elinindia.com"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 9001",
+    "source": "https://www.elinindia.com"
+   },
+   {
+    "name": "ISO 14001",
+    "source": "https://www.elinindia.com"
+   },
+   {
+    "name": "IATF 16949",
+    "source": "https://www.elinindia.com"
+   }
+  ],
+  "materials": [],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
   "name": "PCB Power",
   "website": "https://www.pcbpower.com",
   "city": "Gandhinagar",
@@ -4245,34 +4286,6 @@
   "checked": "2026-12-30"
  },
  {
-  "name": "Asteelflash",
-  "website": "https://asteelflash.com/",
-  "city": "Paris",
-  "country": "France",
-  "lat": 48.84,
-  "lng": 2.55,
-  "citySource": null,
-  "processes": [
-   {
-    "name": "PCB fabrication",
-    "source": "https://asteelflash.com/"
-   },
-   {
-    "name": "PCB assembly",
-    "source": "https://asteelflash.com/"
-   },
-   {
-    "name": "Box build",
-    "source": "https://asteelflash.com/"
-   }
-  ],
-  "certificates": [],
-  "materials": [],
-  "moq": null,
-  "reviews": null,
-  "checked": "2026-12-30"
- },
- {
   "name": "Limtronik",
   "website": "https://www.limtronik.de",
   "city": "Limburg",
@@ -5025,6 +5038,1460 @@
    "text": "No MOQ",
    "source": "https://www.wiringo.com/"
   },
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "Vinyas",
+  "website": "https://www.vinyasit.com",
+  "city": "Mysuru",
+  "country": "India",
+  "lat": 12.31,
+  "lng": 76.66,
+  "citySource": "https://www.vinyasit.com",
+  "processes": [
+   {
+    "name": "PCB fabrication",
+    "source": "https://www.vinyasit.com/ems-capabilities/"
+   },
+   {
+    "name": "PCB assembly",
+    "source": "https://www.vinyasit.com"
+   },
+   {
+    "name": "Box build",
+    "source": "https://www.vinyasit.com/ems-capabilities/"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 9001",
+    "source": "https://www.vinyasit.com"
+   },
+   {
+    "name": "ISO 13485",
+    "source": "https://www.vinyasit.com"
+   },
+   {
+    "name": "AS9100",
+    "source": "https://www.vinyasit.com"
+   }
+  ],
+  "materials": [],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "Cyient DLM",
+  "website": "https://www.cyientdlm.com",
+  "city": "Mysuru",
+  "country": "India",
+  "lat": 12.29,
+  "lng": 76.62,
+  "citySource": "https://www.cyientdlm.com",
+  "processes": [
+   {
+    "name": "CNC machining",
+    "source": "https://www.cyientdlm.com/capabilities/b2p-build-to-print/"
+   },
+   {
+    "name": "Wire harness",
+    "source": "https://www.cyientdlm.com/our-company/certifications/"
+   },
+   {
+    "name": "PCB fabrication",
+    "source": "https://www.cyientdlm.com/capabilities/b2p-build-to-print/"
+   },
+   {
+    "name": "PCB assembly",
+    "source": "https://www.cyientdlm.com"
+   },
+   {
+    "name": "3D printing",
+    "source": "https://www.cyientdlm.com/capabilities/b2p-build-to-print/"
+   },
+   {
+    "name": "Box build",
+    "source": "https://www.cyientdlm.com"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 9001",
+    "source": "https://www.cyientdlm.com"
+   },
+   {
+    "name": "ISO 13485",
+    "source": "https://www.cyientdlm.com"
+   },
+   {
+    "name": "ISO 14001",
+    "source": "https://www.cyientdlm.com/our-company/certifications/"
+   },
+   {
+    "name": "AS9100",
+    "source": "https://www.cyientdlm.com"
+   },
+   {
+    "name": "IATF 16949",
+    "source": "https://www.cyientdlm.com"
+   },
+   {
+    "name": "IPC/WHMA-A-620",
+    "source": "https://www.cyientdlm.com/our-company/certifications/"
+   },
+   {
+    "name": "IPC-A-610",
+    "source": "https://www.cyientdlm.com/our-company/certifications/"
+   }
+  ],
+  "materials": [],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "Avalon Technologies",
+  "website": "https://www.avalontec.com",
+  "city": "Chennai",
+  "country": "India",
+  "lat": 12.98,
+  "lng": 80.2,
+  "citySource": "https://www.avalontec.com/about-us/",
+  "processes": [
+   {
+    "name": "CNC machining",
+    "source": "https://www.avalontec.com"
+   },
+   {
+    "name": "Sheet metal",
+    "source": "https://www.avalontec.com"
+   },
+   {
+    "name": "Wire harness",
+    "source": "https://www.avalontec.com"
+   },
+   {
+    "name": "PCB assembly",
+    "source": "https://www.avalontec.com"
+   },
+   {
+    "name": "Box build",
+    "source": "https://www.avalontec.com"
+   }
+  ],
+  "certificates": [],
+  "materials": [
+   {
+    "name": "Plastics",
+    "source": "https://www.avalontec.com"
+   }
+  ],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "Amber Group",
+  "website": "https://www.ambergroupindia.com",
+  "city": "Gurugram",
+  "country": "India",
+  "lat": 28.46,
+  "lng": 77.03,
+  "citySource": null,
+  "processes": [
+   {
+    "name": "PCB fabrication",
+    "source": "https://www.ambergroupindia.com"
+   },
+   {
+    "name": "PCB assembly",
+    "source": "https://www.ambergroupindia.com"
+   }
+  ],
+  "certificates": [],
+  "materials": [
+   {
+    "name": "Plastics",
+    "source": "https://www.ambergroupindia.com/about/"
+   }
+  ],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "3Ding",
+  "website": "https://3ding.in/",
+  "city": "Chennai",
+  "country": "India",
+  "lat": 13.05,
+  "lng": 80.25,
+  "citySource": "https://3ding.in/",
+  "processes": [
+   {
+    "name": "CNC machining",
+    "source": "https://3ding.in/services/sls-3d-printing-service/"
+   },
+   {
+    "name": "PCB fabrication",
+    "source": "https://3ding.in/"
+   },
+   {
+    "name": "Injection moulding",
+    "source": "https://3ding.in/services/sls-3d-printing-service/"
+   },
+   {
+    "name": "3D printing",
+    "source": "https://3ding.in/"
+   }
+  ],
+  "certificates": [],
+  "materials": [
+   {
+    "name": "Aluminium",
+    "source": "https://3ding.in/services/"
+   },
+   {
+    "name": "Stainless steel",
+    "source": "https://3ding.in/services/"
+   },
+   {
+    "name": "Titanium",
+    "source": "https://3ding.in/services/"
+   },
+   {
+    "name": "Plastics",
+    "source": "https://3ding.in/"
+   },
+   {
+    "name": "Carbon fibre",
+    "source": "https://3ding.in/"
+   }
+  ],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "Imaginarium",
+  "website": "https://www.imaginarium.io/",
+  "city": "Mumbai",
+  "country": "India",
+  "lat": 19.12,
+  "lng": 72.88,
+  "citySource": "https://www.imaginarium.io/",
+  "processes": [
+   {
+    "name": "CNC machining",
+    "source": "https://www.imaginarium.io/"
+   },
+   {
+    "name": "Injection moulding",
+    "source": "https://www.imaginarium.io/"
+   },
+   {
+    "name": "3D printing",
+    "source": "https://www.imaginarium.io/"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 9001",
+    "source": "https://www.imaginarium.io/Contact"
+   },
+   {
+    "name": "ISO 13485",
+    "source": "https://www.imaginarium.io/Contact"
+   },
+   {
+    "name": "AS9100",
+    "source": "https://www.imaginarium.io/Contact"
+   }
+  ],
+  "materials": [
+   {
+    "name": "Carbon fibre",
+    "source": "https://www.imaginarium.io/"
+   }
+  ],
+  "moq": {
+   "text": "no minimums",
+   "source": "https://www.imaginarium.io/"
+  },
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "Think3D",
+  "website": "https://www.think3d.in",
+  "city": "Hyderabad",
+  "country": "India",
+  "lat": 17.39,
+  "lng": 78.49,
+  "citySource": "https://www.think3d.in",
+  "processes": [
+   {
+    "name": "CNC machining",
+    "source": "https://www.think3d.in"
+   },
+   {
+    "name": "Sheet metal",
+    "source": "https://www.think3d.in"
+   },
+   {
+    "name": "PCB fabrication",
+    "source": "https://www.think3d.in"
+   },
+   {
+    "name": "Injection moulding",
+    "source": "https://www.think3d.in"
+   },
+   {
+    "name": "3D printing",
+    "source": "https://www.think3d.in"
+   }
+  ],
+  "certificates": [],
+  "materials": [
+   {
+    "name": "Aluminium",
+    "source": "https://www.think3d.in"
+   },
+   {
+    "name": "Stainless steel",
+    "source": "https://www.think3d.in"
+   },
+   {
+    "name": "Steel",
+    "source": "https://www.think3d.in"
+   },
+   {
+    "name": "Titanium",
+    "source": "https://www.think3d.in/services/"
+   },
+   {
+    "name": "Plastics",
+    "source": "https://www.think3d.in"
+   }
+  ],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "DEK Manufacturing",
+  "website": "https://www.dekmake.com/",
+  "city": "Dongguan",
+  "country": "China",
+  "lat": 23.04,
+  "lng": 113.72,
+  "citySource": null,
+  "processes": [
+   {
+    "name": "CNC machining",
+    "source": "https://www.dekmake.com/"
+   },
+   {
+    "name": "Sheet metal",
+    "source": "https://www.dekmake.com/"
+   },
+   {
+    "name": "3D printing",
+    "source": "https://www.dekmake.com/"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 9001",
+    "source": "https://www.dekmake.com/"
+   },
+   {
+    "name": "ISO 13485",
+    "source": "https://www.dekmake.com/"
+   },
+   {
+    "name": "AS9100",
+    "source": "https://www.dekmake.com/"
+   }
+  ],
+  "materials": [
+   {
+    "name": "Aluminium",
+    "source": "https://www.dekmake.com/"
+   },
+   {
+    "name": "Stainless steel",
+    "source": "https://www.dekmake.com/"
+   },
+   {
+    "name": "Steel",
+    "source": "https://www.dekmake.com/"
+   },
+   {
+    "name": "Titanium",
+    "source": "https://www.dekmake.com/"
+   },
+   {
+    "name": "Plastics",
+    "source": "https://www.dekmake.com/"
+   }
+  ],
+  "moq": {
+   "text": "no MOQ",
+   "source": "https://www.dekmake.com/"
+  },
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "Createproto",
+  "website": "https://createproto.com/",
+  "city": "Shenzhen",
+  "country": "China",
+  "lat": 22.71,
+  "lng": 114.24,
+  "citySource": "https://createproto.com/",
+  "processes": [
+   {
+    "name": "CNC machining",
+    "source": "https://createproto.com/"
+   },
+   {
+    "name": "Sheet metal",
+    "source": "https://createproto.com/"
+   },
+   {
+    "name": "Welding",
+    "source": "https://createproto.com/"
+   },
+   {
+    "name": "Injection moulding",
+    "source": "https://createproto.com/"
+   },
+   {
+    "name": "3D printing",
+    "source": "https://createproto.com/"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 9001",
+    "source": "https://createproto.com/"
+   },
+   {
+    "name": "AS9100",
+    "source": "https://createproto.com/"
+   },
+   {
+    "name": "IATF 16949",
+    "source": "https://createproto.com/"
+   }
+  ],
+  "materials": [
+   {
+    "name": "Aluminium",
+    "source": "https://createproto.com/"
+   },
+   {
+    "name": "Stainless steel",
+    "source": "https://createproto.com/services/cnc-aluminium-machining-parts-service/"
+   },
+   {
+    "name": "Steel",
+    "source": "https://createproto.com/services/cnc-aluminium-machining-parts-service/"
+   },
+   {
+    "name": "Plastics",
+    "source": "https://createproto.com/"
+   }
+  ],
+  "moq": {
+   "text": "MOQ 0",
+   "source": "https://createproto.com/services/cnc-aluminium-machining-parts-service/"
+  },
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "KRMOLD",
+  "website": "https://www.krmold.com",
+  "city": "Shenzhen",
+  "country": "China",
+  "lat": 22.75,
+  "lng": 113.83,
+  "citySource": "https://www.krmold.com",
+  "processes": [
+   {
+    "name": "CNC machining",
+    "source": "https://www.krmold.com"
+   },
+   {
+    "name": "Welding",
+    "source": "https://www.krmold.com"
+   },
+   {
+    "name": "Injection moulding",
+    "source": "https://www.krmold.com"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 9001",
+    "source": "https://www.krmold.com/service/injection-mould-service.html"
+   },
+   {
+    "name": "ISO 13485",
+    "source": "https://www.krmold.com"
+   },
+   {
+    "name": "IATF 16949",
+    "source": "https://www.krmold.com"
+   }
+  ],
+  "materials": [
+   {
+    "name": "Aluminium",
+    "source": "https://www.krmold.com/aboutus"
+   },
+   {
+    "name": "Stainless steel",
+    "source": "https://www.krmold.com/aboutus"
+   },
+   {
+    "name": "Plastics",
+    "source": "https://www.krmold.com"
+   }
+  ],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "Xometry Asia",
+  "website": "https://xometry.asia/zh-hans/",
+  "city": "Shanghai",
+  "country": "China",
+  "lat": 31.22,
+  "lng": 121.45,
+  "citySource": null,
+  "processes": [
+   {
+    "name": "CNC machining",
+    "source": "https://xometry.asia/zh-hans/"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 9001",
+    "source": "https://xometry.asia/zh-hans/"
+   },
+   {
+    "name": "ISO 13485",
+    "source": "https://xometry.asia/zh-hans/vacuum-casting-services/"
+   },
+   {
+    "name": "ISO 14001",
+    "source": "https://xometry.asia/zh-hans/quality-control/"
+   },
+   {
+    "name": "AS9100",
+    "source": "https://xometry.asia/zh-hans/vacuum-casting-services/"
+   }
+  ],
+  "materials": [
+   {
+    "name": "Plastics",
+    "source": "https://xometry.asia/zh-hans/capabilities/"
+   }
+  ],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "Unionfab",
+  "website": "https://www.unionfab.com",
+  "city": "Shanghai",
+  "country": "China",
+  "lat": 31.2,
+  "lng": 121.6,
+  "citySource": "https://www.unionfab.com",
+  "processes": [
+   {
+    "name": "CNC machining",
+    "source": "https://www.unionfab.com"
+   },
+   {
+    "name": "Sheet metal",
+    "source": "https://www.unionfab.com"
+   },
+   {
+    "name": "Injection moulding",
+    "source": "https://www.unionfab.com"
+   },
+   {
+    "name": "3D printing",
+    "source": "https://www.unionfab.com"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 9001",
+    "source": "https://www.unionfab.com"
+   },
+   {
+    "name": "ISO 13485",
+    "source": "https://www.unionfab.com"
+   },
+   {
+    "name": "ISO 14001",
+    "source": "https://www.unionfab.com"
+   },
+   {
+    "name": "IATF 16949",
+    "source": "https://www.unionfab.com"
+   }
+  ],
+  "materials": [
+   {
+    "name": "Aluminium",
+    "source": "https://www.unionfab.com/services/cnc-machining"
+   },
+   {
+    "name": "Stainless steel",
+    "source": "https://www.unionfab.com/services/cnc-machining"
+   },
+   {
+    "name": "Titanium",
+    "source": "https://www.unionfab.com/services/cnc-machining"
+   },
+   {
+    "name": "Plastics",
+    "source": "https://www.unionfab.com"
+   }
+  ],
+  "moq": {
+   "text": "No MOQ",
+   "source": "https://www.unionfab.com/services/cnc-machining"
+  },
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "PCBgogo",
+  "website": "https://www.pcbgogo.com",
+  "city": "Shenzhen",
+  "country": "China",
+  "lat": 22.57,
+  "lng": 113.95,
+  "citySource": "https://www.pcbgogo.com/about-us.html",
+  "processes": [
+   {
+    "name": "CNC machining",
+    "source": "https://www.pcbgogo.com"
+   },
+   {
+    "name": "Wire harness",
+    "source": "https://www.pcbgogo.com"
+   },
+   {
+    "name": "PCB fabrication",
+    "source": "https://www.pcbgogo.com"
+   },
+   {
+    "name": "PCB assembly",
+    "source": "https://www.pcbgogo.com"
+   },
+   {
+    "name": "Injection moulding",
+    "source": "https://www.pcbgogo.com/cnc/cnc-machining-service.html"
+   },
+   {
+    "name": "Box build",
+    "source": "https://www.pcbgogo.com"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 9001",
+    "source": "https://www.pcbgogo.com"
+   },
+   {
+    "name": "ISO 13485",
+    "source": "https://www.pcbgogo.com"
+   },
+   {
+    "name": "ISO 14001",
+    "source": "https://www.pcbgogo.com"
+   },
+   {
+    "name": "IATF 16949",
+    "source": "https://www.pcbgogo.com"
+   },
+   {
+    "name": "IPC-A-610",
+    "source": "https://www.pcbgogo.com"
+   }
+  ],
+  "materials": [
+   {
+    "name": "Aluminium",
+    "source": "https://www.pcbgogo.com"
+   },
+   {
+    "name": "Stainless steel",
+    "source": "https://www.pcbgogo.com"
+   },
+   {
+    "name": "Steel",
+    "source": "https://www.pcbgogo.com/cnc/cnc-machining-service.html"
+   },
+   {
+    "name": "Titanium",
+    "source": "https://www.pcbgogo.com/cnc/cnc-machining-service.html"
+   },
+   {
+    "name": "Plastics",
+    "source": "https://www.pcbgogo.com"
+   }
+  ],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "Makerfabs",
+  "website": "https://www.makerfabs.com",
+  "city": "Shenzhen",
+  "country": "China",
+  "lat": 22.55,
+  "lng": 113.9,
+  "citySource": "https://www.makerfabs.com/service",
+  "processes": [
+   {
+    "name": "CNC machining",
+    "source": "https://www.makerfabs.com"
+   },
+   {
+    "name": "PCB fabrication",
+    "source": "https://www.makerfabs.com"
+   },
+   {
+    "name": "PCB assembly",
+    "source": "https://www.makerfabs.com"
+   },
+   {
+    "name": "3D printing",
+    "source": "https://www.makerfabs.com"
+   }
+  ],
+  "certificates": [],
+  "materials": [
+   {
+    "name": "Aluminium",
+    "source": "https://www.makerfabs.com/service"
+   }
+  ],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "Rapid Axis",
+  "website": "https://rapidaxis.com/",
+  "city": "Littleton",
+  "country": "United States",
+  "lat": 39.61,
+  "lng": -105.02,
+  "citySource": null,
+  "processes": [
+   {
+    "name": "CNC machining",
+    "source": "https://rapidaxis.com/"
+   },
+   {
+    "name": "Sheet metal",
+    "source": "https://rapidaxis.com/"
+   },
+   {
+    "name": "Injection moulding",
+    "source": "https://rapidaxis.com/"
+   },
+   {
+    "name": "3D printing",
+    "source": "https://rapidaxis.com/"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 9001",
+    "source": "https://rapidaxis.com/"
+   }
+  ],
+  "materials": [
+   {
+    "name": "Aluminium",
+    "source": "https://rapidaxis.com/capabilities/production-prototype-cnc-machining/"
+   },
+   {
+    "name": "Stainless steel",
+    "source": "https://rapidaxis.com/capabilities/production-prototype-cnc-machining/"
+   },
+   {
+    "name": "Titanium",
+    "source": "https://rapidaxis.com/"
+   },
+   {
+    "name": "Plastics",
+    "source": "https://rapidaxis.com/capabilities/production-prototype-cnc-machining/"
+   }
+  ],
+  "moq": {
+   "text": "no minimum",
+   "source": "https://rapidaxis.com/capabilities/production-prototype-cnc-machining/production-prototype-cnc-turning/"
+  },
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "CircuitHub",
+  "website": "https://www.circuithub.com/",
+  "city": "Ayer",
+  "country": "United States",
+  "lat": 42.56,
+  "lng": -71.59,
+  "citySource": "https://www.circuithub.com/",
+  "processes": [
+   {
+    "name": "PCB fabrication",
+    "source": "https://www.circuithub.com/"
+   },
+   {
+    "name": "PCB assembly",
+    "source": "https://www.circuithub.com/"
+   },
+   {
+    "name": "3D printing",
+    "source": "https://www.circuithub.com/company/about-us"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 9001",
+    "source": "https://www.circuithub.com/capabilities/certifications"
+   },
+   {
+    "name": "IPC-A-610",
+    "source": "https://www.circuithub.com/capabilities/certifications"
+   }
+  ],
+  "materials": [],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "Epec",
+  "website": "https://www.epectec.com",
+  "city": "New Bedford",
+  "country": "United States",
+  "lat": 41.64,
+  "lng": -70.93,
+  "citySource": "https://www.epectec.com",
+  "processes": [
+   {
+    "name": "CNC machining",
+    "source": "https://www.epectec.com"
+   },
+   {
+    "name": "Wire harness",
+    "source": "https://www.epectec.com"
+   },
+   {
+    "name": "PCB fabrication",
+    "source": "https://www.epectec.com"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 9001",
+    "source": "https://www.epectec.com/about/overview/"
+   }
+  ],
+  "materials": [],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "PCB Unlimited",
+  "website": "https://www.pcbunlimited.com",
+  "city": "Tualatin",
+  "country": "United States",
+  "lat": 45.38,
+  "lng": -122.76,
+  "citySource": "https://www.pcbunlimited.com/contact-us",
+  "processes": [
+   {
+    "name": "Wire harness",
+    "source": "https://www.pcbunlimited.com"
+   },
+   {
+    "name": "PCB fabrication",
+    "source": "https://www.pcbunlimited.com"
+   },
+   {
+    "name": "PCB assembly",
+    "source": "https://www.pcbunlimited.com"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 9001",
+    "source": "https://www.pcbunlimited.com"
+   }
+  ],
+  "materials": [
+   {
+    "name": "Plastics",
+    "source": "https://www.pcbunlimited.com/about-us"
+   }
+  ],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "Blexon",
+  "website": "https://blexon.com/en/",
+  "city": "Berlin",
+  "country": "Germany",
+  "lat": 52.5,
+  "lng": 13.3,
+  "citySource": null,
+  "processes": [
+   {
+    "name": "Sheet metal",
+    "source": "https://blexon.com/en/"
+   },
+   {
+    "name": "Welding",
+    "source": "https://blexon.com/en/"
+   }
+  ],
+  "certificates": [],
+  "materials": [
+   {
+    "name": "Aluminium",
+    "source": "https://blexon.com/en/"
+   },
+   {
+    "name": "Stainless steel",
+    "source": "https://blexon.com/en/"
+   }
+  ],
+  "moq": {
+   "text": "no minimum order quantity",
+   "source": "https://blexon.com/en/"
+  },
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "CNC24",
+  "website": "https://www.cnc24.com/",
+  "city": "Berlin",
+  "country": "Germany",
+  "lat": 52.54,
+  "lng": 13.39,
+  "citySource": "https://www.cnc24.com/additional-services/quality-management/",
+  "processes": [
+   {
+    "name": "CNC machining",
+    "source": "https://www.cnc24.com/"
+   },
+   {
+    "name": "Sheet metal",
+    "source": "https://www.cnc24.com/"
+   },
+   {
+    "name": "Injection moulding",
+    "source": "https://www.cnc24.com/"
+   },
+   {
+    "name": "3D printing",
+    "source": "https://www.cnc24.com/"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 9001",
+    "source": "https://www.cnc24.com/"
+   }
+  ],
+  "materials": [],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "Multi Circuit Boards",
+  "website": "https://www.multi-circuit-boards.eu/index.html",
+  "city": "Haimhausen",
+  "country": "Germany",
+  "lat": 48.32,
+  "lng": 11.55,
+  "citySource": null,
+  "processes": [
+   {
+    "name": "PCB fabrication",
+    "source": "https://www.multi-circuit-boards.eu/index.html"
+   },
+   {
+    "name": "PCB assembly",
+    "source": "https://www.multi-circuit-boards.eu/index.html"
+   }
+  ],
+  "certificates": [],
+  "materials": [],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "Schaeffer Frontplatten",
+  "website": "https://www.schaeffer-ag.de/en/",
+  "city": "Berlin",
+  "country": "Germany",
+  "lat": 52.42,
+  "lng": 13.42,
+  "citySource": "https://www.schaeffer-ag.de/en/",
+  "processes": [
+   {
+    "name": "CNC machining",
+    "source": "https://www.schaeffer-ag.de/en/"
+   }
+  ],
+  "certificates": [],
+  "materials": [
+   {
+    "name": "Aluminium",
+    "source": "https://www.schaeffer-ag.de/en/"
+   }
+  ],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "Fischer Elektronik",
+  "website": "https://www.fischerelektronik.de",
+  "city": "Lüdenscheid",
+  "country": "Germany",
+  "lat": 51.22,
+  "lng": 7.63,
+  "citySource": null,
+  "processes": [
+   {
+    "name": "CNC machining",
+    "source": "https://www.fischerelektronik.de"
+   }
+  ],
+  "certificates": [],
+  "materials": [
+   {
+    "name": "Aluminium",
+    "source": "https://www.fischerelektronik.de"
+   }
+  ],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "Materialise",
+  "website": "https://www.materialise.com/en",
+  "city": "Leuven",
+  "country": "Belgium",
+  "lat": 50.86,
+  "lng": 4.68,
+  "citySource": "https://www.materialise.com/en/about/locations",
+  "processes": [
+   {
+    "name": "3D printing",
+    "source": "https://www.materialise.com/en"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 9001",
+    "source": "https://www.materialise.com/en/industrial/3d-printing-services"
+   },
+   {
+    "name": "ISO 13485",
+    "source": "https://www.materialise.com/en/industrial/3d-printing-services"
+   },
+   {
+    "name": "AS9100",
+    "source": "https://www.materialise.com/en/industrial/3d-printing-services"
+   }
+  ],
+  "materials": [],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "3Faktur",
+  "website": "https://3faktur.com",
+  "city": "Jena",
+  "country": "Germany",
+  "lat": 50.93,
+  "lng": 11.59,
+  "citySource": "https://3faktur.com/impressum_de/",
+  "processes": [
+   {
+    "name": "3D printing",
+    "source": "https://3faktur.com"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 9001",
+    "source": "https://3faktur.com"
+   }
+  ],
+  "materials": [
+   {
+    "name": "Aluminium",
+    "source": "https://3faktur.com"
+   },
+   {
+    "name": "Plastics",
+    "source": "https://3faktur.com/impressum_de/"
+   }
+  ],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "PCBTrain",
+  "website": "https://www.pcbtrain.co.uk",
+  "city": "Haverhill",
+  "country": "United Kingdom",
+  "lat": 52.08,
+  "lng": 0.44,
+  "citySource": null,
+  "processes": [
+   {
+    "name": "CNC machining",
+    "source": "https://www.pcbtrain.co.uk"
+   },
+   {
+    "name": "Sheet metal",
+    "source": "https://www.pcbtrain.co.uk/products-and-services/pcb-assembly/"
+   },
+   {
+    "name": "PCB fabrication",
+    "source": "https://www.pcbtrain.co.uk"
+   },
+   {
+    "name": "PCB assembly",
+    "source": "https://www.pcbtrain.co.uk"
+   },
+   {
+    "name": "Box build",
+    "source": "https://www.pcbtrain.co.uk"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 13485",
+    "source": "https://www.pcbtrain.co.uk"
+   },
+   {
+    "name": "ISO 14001",
+    "source": "https://www.pcbtrain.co.uk"
+   },
+   {
+    "name": "AS9100",
+    "source": "https://www.pcbtrain.co.uk"
+   }
+  ],
+  "materials": [
+   {
+    "name": "Aluminium",
+    "source": "https://www.pcbtrain.co.uk/products-and-services/pcb-stencil-service/"
+   },
+   {
+    "name": "Stainless steel",
+    "source": "https://www.pcbtrain.co.uk/products-and-services/pcb-stencil-service/"
+   }
+  ],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "Get It Made",
+  "website": "https://get-it-made.co.uk",
+  "city": "Sheffield",
+  "country": "United Kingdom",
+  "lat": 53.38,
+  "lng": -1.47,
+  "citySource": null,
+  "processes": [
+   {
+    "name": "CNC machining",
+    "source": "https://get-it-made.co.uk"
+   },
+   {
+    "name": "Sheet metal",
+    "source": "https://get-it-made.co.uk"
+   },
+   {
+    "name": "Welding",
+    "source": "https://get-it-made.co.uk"
+   },
+   {
+    "name": "Injection moulding",
+    "source": "https://get-it-made.co.uk"
+   },
+   {
+    "name": "3D printing",
+    "source": "https://get-it-made.co.uk"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 9001",
+    "source": "https://get-it-made.co.uk"
+   }
+  ],
+  "materials": [
+   {
+    "name": "Aluminium",
+    "source": "https://get-it-made.co.uk"
+   },
+   {
+    "name": "Stainless steel",
+    "source": "https://get-it-made.co.uk/services/cnc-machining"
+   },
+   {
+    "name": "Titanium",
+    "source": "https://get-it-made.co.uk/services/cnc-machining"
+   },
+   {
+    "name": "Plastics",
+    "source": "https://get-it-made.co.uk"
+   }
+  ],
+  "moq": {
+   "text": "no minimum order quantity",
+   "source": "https://get-it-made.co.uk"
+  },
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "3T Additive",
+  "website": "https://www.3t-am.com",
+  "city": "Newbury",
+  "country": "United Kingdom",
+  "lat": 51.4,
+  "lng": -1.32,
+  "citySource": "https://www.3t-am.com/contact-advanced-additive-manufacturing-experts",
+  "processes": [
+   {
+    "name": "CNC machining",
+    "source": "https://www.3t-am.com/about-advanced-additive-manufacturing"
+   },
+   {
+    "name": "3D printing",
+    "source": "https://www.3t-am.com"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "AS9100",
+    "source": "https://www.3t-am.com"
+   }
+  ],
+  "materials": [
+   {
+    "name": "Stainless steel",
+    "source": "https://www.3t-am.com/advanced-additive-manufacturing-capabilities"
+   }
+  ],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "TS PCB",
+  "website": "https://tspcb.pl/",
+  "city": "Warsaw",
+  "country": "Poland",
+  "lat": 52.23,
+  "lng": 21.01,
+  "citySource": null,
+  "processes": [
+   {
+    "name": "PCB fabrication",
+    "source": "https://tspcb.pl/"
+   }
+  ],
+  "certificates": [],
+  "materials": [],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "Gatema",
+  "website": "https://www.gatema.cz",
+  "city": "Boskovice",
+  "country": "Czechia",
+  "lat": 49.49,
+  "lng": 16.66,
+  "citySource": "https://www.gatema.cz",
+  "processes": [
+   {
+    "name": "PCB fabrication",
+    "source": "https://www.gatema.cz"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "AS9100",
+    "source": "https://www.gatema.cz"
+   }
+  ],
+  "materials": [],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "Circuibras",
+  "website": "https://circuibras.com.br/",
+  "city": "São Paulo",
+  "country": "Brazil",
+  "lat": -23.55,
+  "lng": -46.63,
+  "citySource": null,
+  "processes": [
+   {
+    "name": "PCB fabrication",
+    "source": "https://circuibras.com.br/"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 9001",
+    "source": "https://circuibras.com.br/certificacoes/"
+   },
+   {
+    "name": "ISO 14001",
+    "source": "https://circuibras.com.br/certificacoes/"
+   },
+   {
+    "name": "IATF 16949",
+    "source": "https://circuibras.com.br/"
+   }
+  ],
+  "materials": [
+   {
+    "name": "Plastics",
+    "source": "https://circuibras.com.br/certificacoes/"
+   }
+  ],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "Lintek",
+  "website": "https://www.lintek.com.au",
+  "city": "Canberra",
+  "country": "Australia",
+  "lat": -35.31,
+  "lng": 149.13,
+  "citySource": "https://www.lintek.com.au",
+  "processes": [
+   {
+    "name": "CNC machining",
+    "source": "https://www.lintek.com.au/products-and-capabilities/"
+   },
+   {
+    "name": "PCB fabrication",
+    "source": "https://www.lintek.com.au"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 9001",
+    "source": "https://www.lintek.com.au"
+   },
+   {
+    "name": "AS9100",
+    "source": "https://www.lintek.com.au"
+   }
+  ],
+  "materials": [],
+  "moq": null,
+  "reviews": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "PCB Technologies",
+  "website": "https://www.pcb-technologies.com",
+  "city": "Migdal HaEmek",
+  "country": "Israel",
+  "lat": 32.68,
+  "lng": 35.24,
+  "citySource": "https://www.pcb-technologies.com/contact-us/",
+  "processes": [
+   {
+    "name": "PCB fabrication",
+    "source": "https://www.pcb-technologies.com"
+   },
+   {
+    "name": "PCB assembly",
+    "source": "https://www.pcb-technologies.com"
+   },
+   {
+    "name": "Box build",
+    "source": "https://www.pcb-technologies.com/services/"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 9001",
+    "source": "https://www.pcb-technologies.com"
+   },
+   {
+    "name": "ISO 13485",
+    "source": "https://www.pcb-technologies.com"
+   },
+   {
+    "name": "ISO 14001",
+    "source": "https://www.pcb-technologies.com"
+   },
+   {
+    "name": "AS9100",
+    "source": "https://www.pcb-technologies.com"
+   },
+   {
+    "name": "IPC-A-610",
+    "source": "https://www.pcb-technologies.com"
+   }
+  ],
+  "materials": [],
+  "moq": null,
   "reviews": null,
   "checked": "2026-12-30"
  }
