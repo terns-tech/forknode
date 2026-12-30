@@ -90,6 +90,14 @@ def collect(row):
                     break
         return hits
 
+    host = urllib.parse.urlparse(final).netloc
+    gallery = None
+    for href in re.findall(r'href=["\']([^"\'#]+)', page):
+        u = urllib.parse.urljoin(final, href)
+        p = urllib.parse.urlparse(u)
+        if p.netloc == host and re.search(r"/(gallery|portfolio|our-work|showcase|case-stud|products?|projects)", p.path, re.I) and not re.search(r"\.(css|js|png|jpe?g|webp|svg|ico|pdf)$", p.path, re.I):
+            gallery = u
+            break
     moq = next(({"text": m.group(1), "source": u} for u, t in pages if (m := MOQ.search(t))), None)
     city_page = next((u for u, t in pages if row["city"].lower() in t.lower()), None)
     processes = found(PROCESSES)
@@ -100,7 +108,7 @@ def collect(row):
         "lat": float(row["lat"]), "lng": float(row["lng"]),
         "citySource": city_page,
         "processes": processes, "certificates": found(CERTS), "materials": found(MATERIALS), "moq": moq,
-        "reviews": REVIEWS.get(row["name"]),
+        "reviews": REVIEWS.get(row["name"]), "gallery": gallery,
         "checked": datetime.date.today().isoformat(),
     }
 

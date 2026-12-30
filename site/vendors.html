@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; worker-src 'self' blob:; connect-src 'self' https://tiles.openfreemap.org; img-src 'self' data: blob: https://tiles.openfreemap.org; style-src 'self' 'unsafe-inline'; form-action 'none'">
   <title>Vendor map - terns.tech</title>
-  <meta name="description" content="An open map of hardware manufacturing vendors. Every process, certificate and minimum order claim links to its source.">
+  <meta name="description" content="Find hardware manufacturers by process, see what it takes to buy from them in Germany, and check them before you pay.">
   <meta name="theme-color" content="#171b19">
   <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
   <link rel="icon" href="/assets/favicon.png?v=2" type="image/png" sizes="192x192">
@@ -13,7 +13,7 @@
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-  <a class="skip" href="#list">Skip to the vendor list</a>
+  <a class="skip" href="#categories">Skip to the categories</a>
 
   <header class="bar" id="top">
     <a class="brand" href="index.html" aria-label="Home"><span data-site="company">terns.tech</span></a>
@@ -23,6 +23,7 @@
     </div>
   </header>
   <nav id="nav" class="nav" aria-label="Main">
+    <a href="index.html">Home</a>
     <a href="vendors.html">Vendor map</a>
     <a href="mailto:hello@terns.tech">Contact</a>
     <a href="privacy.html">Privacy</a>
@@ -32,50 +33,100 @@
     <section class="dark vm-head">
       <div class="wrap">
         <p class="kicker">Open vendor map</p>
-        <h2>Who makes what, and where the claim comes from.</h2>
-        <p class="small">Hardware manufacturers around the world. Entries are collected automatically from each company's own website by matching keywords, and are <strong>not verified by us</strong>. A mention does not prove the company has that process or certificate. It is not a recommendation.</p>
+        <h2>What do you need made?</h2>
+        <p class="small">Pick a process, shortlist up to three vendors, check them, then ask for quotes. Entries are keyword matches from company websites and are <strong>not verified by us</strong>.</p>
+        <ol class="vm-steps"><li><a href="#categories">1. Pick a process</a></li><li><a href="#results">2. Shortlist</a></li><li><a href="#shortlist">3. Check and ask</a></li><li><a href="#germany">Buying from Germany</a></li></ol>
+      </div>
+    </section>
+
+    <section class="light vm-section" id="categories">
+      <div class="wrap">
+        <div class="vm-cats" id="cats"></div>
+        <p class="fine">Pictures are illustrative. They are not the vendors' products.</p>
+      </div>
+    </section>
+
+    <section class="light vm-section" id="results" hidden>
+      <div class="vm-bar">
+        <form class="wrap vm-filters" id="filters">
+          <label>Search<input type="search" id="q" placeholder="Name, city or country"></label>
+          <label>Process<select id="process"><option value="">All processes</option></select></label>
+          <label>Where<select id="country"><option value="">All countries</option><option value="EU">EU only</option></select></label>
+          <label>Material<select id="material"><option value="">Any</option></select></label>
+          <label>Certificate<select id="cert"><option value="">Any</option></select></label>
+          <label class="vm-check"><input type="checkbox" id="nomoq"> No minimum order</label>
+        </form>
+        <div class="wrap vm-status">
+          <p id="count" role="status" aria-live="polite"></p>
+          <div id="chips"></div>
+          <button type="button" class="vm-ghost" id="maptoggle" aria-pressed="false">Show map</button>
+        </div>
+      </div>
+      <div id="map" role="region" aria-label="Map of vendors" hidden></div>
+      <div class="wrap">
+        <div class="grid3" id="cards"></div>
+        <p class="cta-row"><button type="button" class="btn" id="more" hidden>Show more</button></p>
+      </div>
+    </section>
+
+    <section class="dark vm-section" id="shortlist">
+      <div class="wrap">
+        <h2>Your shortlist</h2>
+        <p class="small">A main vendor and a tested backup beat thirty contacts. Saved only in this browser.</p>
+        <div id="picked"></div>
+        <div class="vm-two">
+          <div>
+            <h3>Check before you pay</h3>
+            <ul class="vm-checks" id="checks"></ul>
+          </div>
+          <div>
+            <h3>Quote request with safeguards</h3>
+            <label for="rfq-text" class="fine">Fill in the brackets, then send it from your own email.</label>
+            <textarea id="rfq-text" rows="18"></textarea>
+            <p><button type="button" class="btn" id="copy">Copy message</button> <span id="copied" role="status"></span></p>
+          </div>
+        </div>
         <div class="vm-cad">
-          <h3>Have a design? Check it here</h3>
+          <h3>Check your design file</h3>
           <p><strong>Your file never leaves your computer.</strong> It is read inside your browser. We do not upload, store or see it.</p>
           <label>STEP file (.step or .stp, up to 50 MB)<input type="file" id="cad" accept=".step,.stp"></label>
           <p id="cad-out" role="status" aria-live="polite"></p>
-          <p class="fine">The check reads overall size and number of bodies. It cannot tell the process or material, or judge whether a part can be made. Choose those below to narrow the list, then ask the vendor about size limits.</p>
+          <p class="fine">Reads overall size and number of bodies, and adds the size to your quote request. It cannot judge whether a part can be made.</p>
         </div>
-        <form class="vm-filters" id="filters">
-          <label>Search<input type="search" id="q" placeholder="Name, city or country"></label>
-          <label>Process<select id="process"><option value="">All processes</option></select></label>
-          <label>Material mentioned<select id="material"><option value="">Any</option></select></label>
-          <label>Country<select id="country"><option value="">All countries</option></select></label>
-          <label>Certificate mentioned<select id="cert"><option value="">Any</option></select></label>
-          <label class="vm-check"><input type="checkbox" id="nomoq"> Says no minimum order</label>
-        </form>
-        <p class="fine" id="count" role="status" aria-live="polite"></p>
       </div>
     </section>
 
-    <div id="map" role="region" aria-label="Map of vendors"></div>
-
-    <section class="light vm-list" id="list">
+    <section class="light vm-section" id="germany">
       <div class="wrap">
-        <div class="grid3" id="cards"></div>
-        <div class="note">
-          <p><strong>Read this before ordering.</strong> A keyword on a company's page is not proof of capability. Certificates can be out of date or false: check the number with the certification body, or look it up on <a href="https://www.iafcertsearch.org/" target="_blank" rel="noopener">IAF CertSearch</a>. Map positions are city level.</p>
-          <p>Prices, lead times and projects are not listed because we have no sourced data for them yet.</p>
-          <p><a data-vm-mail="Add a vendor" href="#">Add a vendor</a> &middot; <a data-vm-mail="Correct or remove a listing" href="#">Correct or remove a listing</a>. Reviews need proof of an order, and the vendor gets to reply before anything is published.</p>
+        <h2>Buying from Germany</h2>
+        <p class="small">For ordinary civilian parts there is generally no ban on buying from the countries listed here. What changes is the paperwork. Defence, dual-use and publicly funded purchases have extra rules.</p>
+        <div class="vm-two">
+          <div>
+            <h3>Vendor inside the EU</h3>
+            <ol>
+              <li>No customs clearance.</li>
+              <li>Give your VAT ID and <a href="https://ec.europa.eu/taxation_customs/vies/" target="_blank" rel="noopener">check theirs in VIES</a>. Business-to-business goods are usually invoiced without their VAT, and you account for it in Germany.</li>
+              <li>Agree delivery terms and inspection in writing.</li>
+            </ol>
+          </div>
+          <div>
+            <h3>Vendor outside the EU</h3>
+            <ol>
+              <li>Get an <a href="https://www.zoll.de/EN/Businesses/Movement-of-goods/Import/Duties-and-taxes/EORI-number/eori-number_node.html" target="_blank" rel="noopener">EORI number</a> from German customs.</li>
+              <li>Find the tariff code for each part and check duty and trade measures in <a href="https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en" target="_blank" rel="noopener">TARIC</a>.</li>
+              <li>Budget import VAT, normally 19%. VAT-registered businesses can usually reclaim it.</li>
+              <li>Ask for a commercial invoice, packing list and proof of origin.</li>
+              <li>Agree who pays import charges: DAP (you) or DDP (the seller).</li>
+              <li>Steel or aluminium: check <a href="https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en" target="_blank" rel="noopener">CBAM</a>. Importers under 50 tonnes a year are reported to be exempt.</li>
+              <li>Screen the supplier on the <a href="https://www.sanctionsmap.eu/" target="_blank" rel="noopener">EU sanctions map</a>.</li>
+            </ol>
+          </div>
         </div>
+        <p class="note">If you sell the finished product, you carry its EU conformity duties, such as CE marking, RoHS and product safety. This is general information, not legal or customs advice. Confirm with a customs broker or your chamber of commerce (IHK). A vendor's address may not be where the goods ship from.</p>
+        <p><a data-vm-mail="Add a vendor" href="#">Add a vendor</a> &middot; <a data-vm-mail="Correct or remove a listing" href="#">Correct or remove a listing</a></p>
       </div>
     </section>
   </main>
-
-  <footer hidden class="site-footer dark" id="footer">
-    <div class="wrap foot">
-      <div class="foot-cols">
-        <div><a href="index.html">Home</a><a href="mailto:hello@terns.tech">Contact: hello@terns.tech</a><a href="privacy.html">Privacy</a></div>
-      </div>
-      <a class="totop" href="#top">Top of page</a>
-    </div>
-    <div class="wrap fine legal"><span id="year"></span> <span data-site="company">terns.tech</span></div>
-  </footer>
 
   <script src="assets/site-config.js"></script>
   <script src="assets/app.js"></script>

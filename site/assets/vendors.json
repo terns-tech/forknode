@@ -43,6 +43,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.finesheetmetal.com/projects.php",
   "checked": "2026-12-30"
  },
  {
@@ -72,6 +73,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -96,6 +98,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -145,6 +148,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -198,6 +202,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.indicelectronics.com/services/product-engineering/dfx--design-for-excellence",
   "checked": "2026-12-30"
  },
  {
@@ -248,6 +253,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -290,6 +296,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -348,6 +355,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://karkhana.io/case-studies/",
   "checked": "2026-12-30"
  },
  {
@@ -402,6 +410,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -444,6 +453,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -481,6 +491,7 @@
    "source": "https://www.lioncircuits.com/pcb-manufacturing-capabilities"
   },
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -539,6 +550,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://sfotechnologies.net/case-studies",
   "checked": "2026-12-30"
  },
  {
@@ -576,6 +588,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.kaynestechnology.co.in/gallery.html",
   "checked": "2026-12-30"
  },
  {
@@ -608,6 +621,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://syrmasgs.com/case-studies/",
   "checked": "2026-12-30"
  },
  {
@@ -673,6 +687,7 @@
    "source": "https://www.3erp.com/services/cnc-machining/"
   },
   "reviews": null,
+  "gallery": "https://www.3erp.com/case-study/",
   "checked": "2026-12-30"
  },
  {
@@ -738,6 +753,7 @@
    "source": "https://www.tuofa-cncmachining.com/cnc-machining-service/"
   },
   "reviews": null,
+  "gallery": "https://www.tuofa-cncmachining.com/products/",
   "checked": "2026-12-30"
  },
  {
@@ -799,6 +815,7 @@
    "source": "https://belitechnologies.com/"
   },
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -877,6 +894,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -926,6 +944,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -950,6 +969,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.seeedstudio.com/xiao-series-page/products?c_event_medium=Home%3A%3Achannel%3A%3A0%3A%3A1%3A%3AXIAO",
   "checked": "2026-12-30"
  },
  {
@@ -1035,6 +1055,7 @@
    "source": "https://www.rapiddirect.com"
   },
   "reviews": null,
+  "gallery": "https://www.rapiddirect.com/case-studies/",
   "checked": "2026-12-30"
  },
  {
@@ -1105,6 +1126,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://waykenrm.com/case-studies/",
   "checked": "2026-12-30"
  },
  {
@@ -1186,6 +1208,7 @@
    "source": "https://hlhrapid.com/cnc-machining-services/"
   },
   "reviews": null,
+  "gallery": "https://hlhrapid.com/case-studies",
   "checked": "2026-12-30"
  },
  {
@@ -1230,6 +1253,7 @@
    "source": "https://www.haizol.com/services/plastic-injection-molding-service"
   },
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -1272,6 +1296,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -1330,6 +1355,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -1415,6 +1441,7 @@
    "source": "https://www.elecrow.com/services.html"
   },
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -1480,6 +1507,7 @@
    "source": "https://www.protolabs.com/en-gb/"
   },
   "reviews": null,
+  "gallery": "https://www.protolabs.com/en-gb/resources/case-studies/",
   "checked": "2026-12-30"
  },
  {
@@ -1546,6 +1574,7 @@
   ],
   "moq": null,
   "reviews": "https://www.trustpilot.com/review/hubs.com",
+  "gallery": "https://www.hubs.com/production-orders/",
   "checked": "2026-12-30"
  },
  {
@@ -1604,6 +1633,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -1669,6 +1699,7 @@
    "source": "https://geomiq.com"
   },
   "reviews": null,
+  "gallery": "https://geomiq.com/customers/case-study-brompton/",
   "checked": "2026-12-30"
  },
  {
@@ -1730,6 +1761,7 @@
    "source": "https://www.weerg.com/about-us"
   },
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -1763,6 +1795,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -1801,6 +1834,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -1847,6 +1881,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.facturee.de/case-studies/",
   "checked": "2026-12-30"
  },
  {
@@ -1909,6 +1944,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -1933,6 +1969,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -1986,6 +2023,7 @@
    "source": "https://www.sculpteo.com/en/services/online-3d-printing-service/"
   },
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -2018,6 +2056,7 @@
    "source": "https://www.eurocircuits.com/services/pcb-proto/"
   },
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -2046,6 +2085,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://aisler.net/en/products",
   "checked": "2026-12-30"
  },
  {
@@ -2079,6 +2119,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://de.beta-layout.com/portfolio/",
   "checked": "2026-12-30"
  },
  {
@@ -2121,6 +2162,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -2182,6 +2224,7 @@
    "source": "https://sendcutsend.com"
   },
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -2227,6 +2270,7 @@
    "source": "https://www.oshcut.com"
   },
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -2247,6 +2291,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -2328,6 +2373,7 @@
    "source": "https://www.fictiv.com/capabilities/cnc-machining-services"
   },
   "reviews": null,
+  "gallery": "https://www.fictiv.com/production",
   "checked": "2026-12-30"
  },
  {
@@ -2369,6 +2415,7 @@
    "source": "https://www.macrofab.com"
   },
   "reviews": null,
+  "gallery": "https://www.macrofab.com/case-studies",
   "checked": "2026-12-30"
  },
  {
@@ -2402,6 +2449,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.screamingcircuits.com/approach/case-studies",
   "checked": "2026-12-30"
  },
  {
@@ -2452,6 +2500,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.protoexpress.com/products/",
   "checked": "2026-12-30"
  },
  {
@@ -2497,6 +2546,7 @@
    "source": "https://www.advancedpcb.com/en-us/"
   },
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -2554,6 +2604,7 @@
    "source": "https://www.ponoko.com"
   },
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -2600,6 +2651,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -2657,6 +2709,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -2681,6 +2734,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -2705,6 +2759,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -2733,6 +2788,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.kontron.com/en/group/product-responsibility/vulnerability",
   "checked": "2026-12-30"
  },
  {
@@ -2783,6 +2839,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -2837,6 +2894,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -2899,6 +2957,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.svi-hq.com/services/product-design-and-development-manufacturing?hsLang=en",
   "checked": "2026-12-30"
  },
  {
@@ -2961,6 +3020,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.vexos.com/case-studies/",
   "checked": "2026-12-30"
  },
  {
@@ -3027,6 +3087,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.seasongroup.com/services/dfm-ems/production-capabilities/",
   "checked": "2026-12-30"
  },
  {
@@ -3093,6 +3154,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.volex.com/products-and-services",
   "checked": "2026-12-30"
  },
  {
@@ -3126,6 +3188,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.rangsonsaerospace.com/products/thermal",
   "checked": "2026-12-30"
  },
  {
@@ -3167,6 +3230,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.elinindia.com/products/",
   "checked": "2026-12-30"
  },
  {
@@ -3200,6 +3264,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -3262,6 +3327,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -3336,6 +3402,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -3405,6 +3472,7 @@
    "source": "https://www.nextpcb.com/pcb-assembly-services"
   },
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -3459,6 +3527,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://richconn.com/case-studies/",
   "checked": "2026-12-30"
  },
  {
@@ -3521,6 +3590,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.runsom.com/resources/case-study/",
   "checked": "2026-12-30"
  },
  {
@@ -3582,6 +3652,7 @@
    "source": "https://www.machining-custom.com"
   },
   "reviews": null,
+  "gallery": "https://www.machining-custom.com/product/",
   "checked": "2026-12-30"
  },
  {
@@ -3647,6 +3718,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.komaspec.com/product-assembly-service-china/",
   "checked": "2026-12-30"
  },
  {
@@ -3676,6 +3748,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.meritec.com/products",
   "checked": "2026-12-30"
  },
  {
@@ -3733,6 +3806,7 @@
    "source": "https://www.protocase.com"
   },
   "reviews": null,
+  "gallery": "https://www.protocase.com/products/",
   "checked": "2026-12-30"
  },
  {
@@ -3785,6 +3859,7 @@
    "source": "https://www.emachineshop.com"
   },
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -3847,6 +3922,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://quickparts.com/case-studies/",
   "checked": "2026-12-30"
  },
  {
@@ -3901,6 +3977,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -3930,6 +4007,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -3967,6 +4045,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.neotech.com/case-studies/",
   "checked": "2026-12-30"
  },
  {
@@ -4005,6 +4084,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.bench.com/product-design-launch",
   "checked": "2026-12-30"
  },
  {
@@ -4055,6 +4135,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.sanmina.com/products-and-services/",
   "checked": "2026-12-30"
  },
  {
@@ -4084,6 +4165,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -4138,6 +4220,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://flex.com/products",
   "checked": "2026-12-30"
  },
  {
@@ -4180,6 +4263,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.celestica.com/our-expertise/services/product-licensing-services",
   "checked": "2026-12-30"
  },
  {
@@ -4229,6 +4313,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.nortechsys.com/product-lifecycle-solutions-and-repair/",
   "checked": "2026-12-30"
  },
  {
@@ -4283,6 +4368,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -4307,6 +4393,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -4327,6 +4414,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.melecs.com/product-life-cycle-management",
   "checked": "2026-12-30"
  },
  {
@@ -4377,6 +4465,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -4418,6 +4507,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -4442,6 +4532,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -4475,6 +4566,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.inission.com/services/product-maintenance/",
   "checked": "2026-12-30"
  },
  {
@@ -4524,6 +4616,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -4565,6 +4658,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://newayselectronics.com/products/",
   "checked": "2026-12-30"
  },
  {
@@ -4622,6 +4716,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -4642,6 +4737,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://vestelinternational.com/our-business/innovation-design/product-technologies",
   "checked": "2026-12-30"
  },
  {
@@ -4671,6 +4767,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.p-ban.com/services/product/",
   "checked": "2026-12-30"
  },
  {
@@ -4709,6 +4806,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -4729,6 +4827,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.pkcgroup.com/products.html",
   "checked": "2026-12-30"
  },
  {
@@ -4766,6 +4865,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -4811,6 +4911,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -4844,6 +4945,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -4886,6 +4988,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -4928,6 +5031,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.pcbcart.com/article/list/case-studies.html",
   "checked": "2026-12-30"
  },
  {
@@ -4970,6 +5074,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -5039,6 +5144,7 @@
    "source": "https://www.wiringo.com/"
   },
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -5080,6 +5186,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -5149,6 +5256,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.cyientdlm.com/case-studies/cockpit-display-lru/",
   "checked": "2026-12-30"
  },
  {
@@ -5190,6 +5298,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -5219,6 +5328,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -5272,6 +5382,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://3ding.in/services/product-development/",
   "checked": "2026-12-30"
  },
  {
@@ -5321,6 +5432,7 @@
    "source": "https://www.imaginarium.io/"
   },
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -5378,6 +5490,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.think3d.in/case-studies/",
   "checked": "2026-12-30"
  },
  {
@@ -5443,6 +5556,7 @@
    "source": "https://www.dekmake.com/"
   },
   "reviews": null,
+  "gallery": "https://www.dekmake.com/production-cnc-machining-services/",
   "checked": "2026-12-30"
  },
  {
@@ -5512,6 +5626,7 @@
    "source": "https://createproto.com/services/cnc-aluminium-machining-parts-service/"
   },
   "reviews": null,
+  "gallery": "https://createproto.com/engineering/product-development/",
   "checked": "2026-12-30"
  },
  {
@@ -5566,6 +5681,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.krmold.com/products",
   "checked": "2026-12-30"
  },
  {
@@ -5608,6 +5724,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://xometry.asia/zh-hans/case-studies/",
   "checked": "2026-12-30"
  },
  {
@@ -5677,6 +5794,7 @@
    "source": "https://www.unionfab.com/services/cnc-machining"
   },
   "reviews": null,
+  "gallery": "https://www.unionfab.com/case-studies",
   "checked": "2026-12-30"
  },
  {
@@ -5759,6 +5877,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -5796,6 +5915,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.makerfabs.com/other-services/product-certificates.html",
   "checked": "2026-12-30"
  },
  {
@@ -5853,6 +5973,7 @@
    "source": "https://rapidaxis.com/capabilities/production-prototype-cnc-machining/production-prototype-cnc-turning/"
   },
   "reviews": null,
+  "gallery": "https://rapidaxis.com/capabilities/production-prototype-cnc-machining/",
   "checked": "2026-12-30"
  },
  {
@@ -5890,6 +6011,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.circuithub.com/case-studies",
   "checked": "2026-12-30"
  },
  {
@@ -5923,6 +6045,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.epectec.com/case-studies/",
   "checked": "2026-12-30"
  },
  {
@@ -5961,6 +6084,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.pcbunlimited.com/products/offshore-pcbs",
   "checked": "2026-12-30"
  },
  {
@@ -5997,6 +6121,7 @@
    "source": "https://blexon.com/en/"
   },
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -6034,6 +6159,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.cnc24.com/resources/case-study/",
   "checked": "2026-12-30"
  },
  {
@@ -6058,6 +6184,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -6083,6 +6210,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.schaeffer-ag.de/en/products/cnc-products",
   "checked": "2026-12-30"
  },
  {
@@ -6108,6 +6236,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -6141,6 +6270,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.materialise.com/en/healthcare/products-services",
   "checked": "2026-12-30"
  },
  {
@@ -6175,6 +6305,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -6233,6 +6364,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.pcbtrain.co.uk/products-and-services/",
   "checked": "2026-12-30"
  },
  {
@@ -6294,6 +6426,7 @@
    "source": "https://get-it-made.co.uk"
   },
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -6328,6 +6461,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -6348,6 +6482,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -6373,6 +6508,46 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
+  "checked": "2026-12-30"
+ },
+ {
+  "name": "Circuibras",
+  "website": "https://circuibras.com.br/",
+  "city": "São Paulo",
+  "country": "Brazil",
+  "lat": -23.55,
+  "lng": -46.63,
+  "citySource": null,
+  "processes": [
+   {
+    "name": "PCB fabrication",
+    "source": "https://circuibras.com.br/"
+   }
+  ],
+  "certificates": [
+   {
+    "name": "ISO 9001",
+    "source": "https://circuibras.com.br/certificacoes/"
+   },
+   {
+    "name": "ISO 14001",
+    "source": "https://circuibras.com.br/certificacoes/"
+   },
+   {
+    "name": "IATF 16949",
+    "source": "https://circuibras.com.br/"
+   }
+  ],
+  "materials": [
+   {
+    "name": "Plastics",
+    "source": "https://circuibras.com.br/certificacoes/"
+   }
+  ],
+  "moq": null,
+  "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -6406,6 +6581,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.lintek.com.au/products-and-capabilities/",
   "checked": "2026-12-30"
  },
  {
@@ -6455,6 +6631,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -6497,6 +6674,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://sansera.in/product-design",
   "checked": "2026-12-30"
  },
  {
@@ -6547,6 +6725,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://belriseindustries.com/products/automotive-product-two-wheeler",
   "checked": "2026-12-30"
  },
  {
@@ -6572,6 +6751,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -6597,6 +6777,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.shogini.com/products/",
   "checked": "2026-12-30"
  },
  {
@@ -6639,6 +6820,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.finelineindia.com/products/",
   "checked": "2026-12-30"
  },
  {
@@ -6664,6 +6846,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -6702,6 +6885,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -6731,6 +6915,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -6777,6 +6962,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -6839,6 +7025,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.escatec.com/case-study/controlant",
   "checked": "2026-12-30"
  },
  {
@@ -6892,6 +7079,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -6937,6 +7125,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.norautron.com/product-ramp-up",
   "checked": "2026-12-30"
  },
  {
@@ -6961,6 +7150,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.etteplan.com/services/engineering/product-development/",
   "checked": "2026-12-30"
  },
  {
@@ -6981,6 +7171,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -7019,6 +7210,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -7047,6 +7239,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.semecs.com/services/product-life-cycle-management",
   "checked": "2026-12-30"
  },
  {
@@ -7077,6 +7270,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.plexus.com/solutions/design-and-development/product-strategy/",
   "checked": "2026-12-30"
  },
  {
@@ -7118,6 +7312,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -7171,6 +7366,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -7211,6 +7407,7 @@
    "source": "https://www.rbbsystems.com/capabilities/legacy-lifecycle-extension"
   },
   "reviews": null,
+  "gallery": "https://www.rbbsystems.com/resources/case-studies",
   "checked": "2026-12-30"
  },
  {
@@ -7245,6 +7442,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -7303,6 +7501,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://syncfab.com/case-study/",
   "checked": "2026-12-30"
  },
  {
@@ -7360,6 +7559,7 @@
    "source": "https://www.shapeways.com"
   },
   "reviews": null,
+  "gallery": "https://www.shapeways.com/resources/case-studies",
   "checked": "2026-12-30"
  },
  {
@@ -7397,6 +7597,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -7421,6 +7622,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.ttelectronics.com/product-cross-ref?k=",
   "checked": "2026-12-30"
  },
  {
@@ -7462,6 +7664,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -7487,6 +7690,7 @@
   "materials": [],
   "moq": null,
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -7580,6 +7784,7 @@
    "source": "https://www.ourpcb.com"
   },
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  },
  {
@@ -7634,6 +7839,7 @@
   ],
   "moq": null,
   "reviews": null,
+  "gallery": "https://www.mokotechnology.com/product/",
   "checked": "2026-12-30"
  },
  {
@@ -7674,6 +7880,7 @@
    "source": "https://www.venture-mfg.com"
   },
   "reviews": null,
+  "gallery": "https://www.venture-mfg.com/product-reliability-testing/",
   "checked": "2026-12-30"
  },
  {
@@ -7767,6 +7974,7 @@
    "source": "https://www.pcbasic.com"
   },
   "reviews": null,
+  "gallery": null,
   "checked": "2026-12-30"
  }
 ]
