@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vendor map - terns.tech</title>
+  <meta name="description" content="An open map of hardware manufacturing vendors. Every process, certificate and minimum order claim links to its source.">
+  <meta name="theme-color" content="#171b19">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.png?v=2" type="image/png" sizes="192x192">
+  <link rel="stylesheet" href="assets/maplibre/maplibre-gl.css">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#list">Skip to the vendor list</a>
+
+  <header class="bar" id="top">
+    <a class="brand" href="index.html" aria-label="Home"><span data-site="company">terns.tech</span></a>
+    <div class="bar-right">
+      <a class="bar-link" href="vendors.html" aria-current="page">Vendor map</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button>
+    </div>
+  </header>
+  <nav id="nav" class="nav" aria-label="Main">
+    <a href="index.html#build">What we build</a>
+    <a href="index.html#assembly">Assembly</a>
+    <a href="index.html#testing">Testing</a>
+    <a href="vendors.html">Vendor map</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section class="dark vm-head">
+      <div class="wrap">
+        <p class="kicker">Open vendor map</p>
+        <h2>Who makes what, and where the claim comes from.</h2>
+        <p class="small">Hardware manufacturers around the world. Entries are collected automatically from each company's own website by matching keywords, and are <strong>not verified by us</strong>. A mention does not prove the company has that process or certificate. It is not a recommendation.</p>
+        <form class="vm-filters" id="filters" onsubmit="return false">
+          <label>Search<input type="search" id="q" placeholder="Name, city or country"></label>
+          <label>Process<select id="process"><option value="">All processes</option></select></label>
+          <label>Country<select id="country"><option value="">All countries</option></select></label>
+          <label>Certificate mentioned<select id="cert"><option value="">Any</option></select></label>
+          <label class="vm-check"><input type="checkbox" id="nomoq"> Says no minimum order</label>
+        </form>
+        <p class="fine" id="count" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <div id="map" role="region" aria-label="Map of vendors"></div>
+
+    <section class="light vm-list" id="list">
+      <div class="wrap">
+        <div class="grid3" id="cards"></div>
+        <div class="note">
+          <p><strong>Read this before ordering.</strong> A keyword on a company's page is not proof of capability. Certificates can be out of date or false: check the number with the certification body, or look it up on <a href="https://www.iafcertsearch.org/" target="_blank" rel="noopener">IAF CertSearch</a>. Map positions are city level.</p>
+          <p>Prices, lead times and projects are not listed because we have no sourced data for them yet.</p>
+          <p><a data-vm-mail="Add a vendor" href="#">Add a vendor</a> &middot; <a data-vm-mail="Correct or remove a listing" href="#">Correct or remove a listing</a>. Reviews need proof of an order, and the vendor gets to reply before anything is published.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer dark">
+    <div class="wrap foot">
+      <div class="foot-cols">
+        <div><a href="index.html">Home</a><a href="index.html#contact">Contact</a><a href="privacy.html">Privacy</a></div>
+      </div>
+      <a class="totop" href="#top">Top of page</a>
+    </div>
+    <div class="wrap fine legal"><span id="year"></span> <span data-site="company">terns.tech</span></div>
+  </footer>
+
+  <script src="assets/site-config.js"></script>
+  <script src="assets/app.js"></script>
+  <script src="assets/maplibre/maplibre-gl.js"></script>
+  <script src="assets/vendors.js"></script>
+</body>
+</html>
